@@ -1,0 +1,50 @@
+{
+  "Ar hap": {
+    "Dechrau efo pellter": ["Stopio", "Brecio", "Meddwl", "Amser"],
+    "Rhannau o gell planhigyn": ["Cloroplastau", "Cnewyllyn", "Cellfur", "Gwagolyn"],
+    "Cydrannau Trydanol": ["Bwlb", "Gwrthydd", "Foltmedr", "LED"],
+    "Gwyddonwyr enwog mewn hanes microbau": ["Pasteur", "Hooke", "Flemming", "Jenner"]
+  },
+  "Gegin gwyddoniaeth": {
+    "Cyflyrau Mater": ["Solid", "Hylif", "Nwy", "Plasma"],
+    "Newidiadau Ffisegol": ["Torri pren", "Cymysgu marblen", "Anweddu", "Cyddwyso"],
+    "Newidiadau Cyflwr": ["Ymsolido", "Sychdarthu", "Dyddodi", "Ymdoddi"],
+    "Newid cemegol": ["Hylosgi", "Carmaleiddio", "Emwsliwn", "Adwaith Maillard"]
+  },
+  "Elfennau": {
+    "Elfennau sydd wedi enwi ar ol pobl": ["Einsteiniwm", "Nobeliwm", "Curiwm", "Mendeleviwm"],
+    "Elfennau sydd wedi enwi ar ol llefydd": ["Americiwm", "Franciwm", "Germaniwm", "Gallium"],
+    "Elfennau grwp 1": ["Potasiwm", "Lithiwm", "Sodiwm", "Rwbidiwm"],
+    "Elfennau efo symbol un llythyren": ["Hydrogen", "Ocsigen", "Fflwrin", "Nitrogen"]
+  },
+  "Bwyd, Iechyd a Fi": {
+    "Grwpiau bwyd": ["Carbohydradau", "Braster", "Protein", "Fitaminau"],
+    "Afiechydon": ["Scurvy", "Anemia", "Clefyd y gallon", "Clefyd y siwgr"],
+    "Organnau’r corff": ["Croen", "Calon", "Ysgyfaint", "Arennau"],
+    "Rhannau o’r system treulio": ["Coluddyn Mawr", "Coluddyn Bach", "Oesoffagws", "Ceg"]
+  },
+  "Pethau byw": {
+    "Microbau": ["Bacteria", "Ffwng", "Firysau", "Algae"],
+    "Fertebratau": ["Mammolion", "Pysgod", "Adar", "Ymlusgiaid"],
+    "Nodweddion mammolion": ["Gwaed cynnes", "Anadlu efo ysgyfaint", "Blew dros croen", "Yfed llaeth y fam"],
+    "Bacteria": ["Yersinia Pestis", "Salmonella", "E.Coli", "Staphylococcus Aureus"]
+  },
+  "CSI Plasmawr": {
+    "Offer mesur": ["Thermomedr", "Pren Mesur", "Stopwats", "Silindr Mesur"],
+    "Unedau mesur": ["Eiliad", "Gradd Celsiws", "Gramiau", "Litrau"],
+    "Rheolau labordy": ["Dim rhedeg", "Dim bwyta", "Dim yfed", "Clymu gwallt hir yn ol"],
+    "STEM": ["Gwyddoniaeth", "Technoleg", "Peirianneg", "Mathemateg"]
+  },
+  "Y gofod": {
+    "Cewri nwyol": ["Wranws", "Sadwrn", "Neifion", "Iau"],
+    "Planedau carregog": ["Y Ddaear", "Mawrth", "Mercher", "Gwener"],
+    "Rhannau o’r sbectrwm electromagnetig": ["Pelydrau X", "Pelydrau Gama", "Isgoch", "Golau Gweladwy"],
+    "Camau Bywyd Ser": ["Nifiwl", "Protoseren", "Cawr Coch", "Twll Du"]
+  },
+  "Cemeg": {
+    "Rhannau o atom": ["Proton", "Niwtron", "Electron", "Niwclews"],
+    "Nwyon yn yr aer": ["Ocsigen", "Carbon Deuocsid", "Nitrogen", "Argon"],
+    "Graddau": ["A* i U", "Celsiws", "Onglau", "Farenheit"],
+    "Unedau sydd wedi enwi aro l gwyddonwyr": ["Tesla", "Newton", "Watt", "Folt"]
+  }
+}
