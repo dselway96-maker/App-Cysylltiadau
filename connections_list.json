@@ -46,5 +46,23 @@
     "Nwyon yn yr aer": ["Ocsigen", "Carbon Deuocsid", "Nitrogen", "Argon"],
     "Graddau": ["A* i U", "Celsiws", "Onglau", "Farenheit"],
     "Unedau sydd wedi enwi aro l gwyddonwyr": ["Tesla", "Newton", "Watt", "Folt"]
+  },
+    "Plasmawr": {
+    "Wedi mynd i'r un ysgol": ["Mr Griffiths", "Mr Selway", "Mr Hughes", "Mr Huws"],
+    "Bandiau o Plasmawr": ["Dadleoli", "Penbleth", "Wig Wam", "Bollt"],
+    "Dysgu Bioleg": ["Mrs Todd-Thomas", "Mr Davies", "Miss Jones", "Mrs Smyth"],
+    "Unedau sydd wedi enwi aro l gwyddonwyr": ["Treganna", "Pwll Coch", "Creigiau", "Pencae"]
+  },
+    "Y corff": {
+    "Rhannau o'r gwaed": ["Plasma", "Celloedd Coch", "Celloedd Gwyn", "Platennau"],
+    "Esgyrn": ["Penglog", "Gen", "Asgwrn Cefn", "Pelfis"],
+    "Systemau": ["Nerfol", "Cyhyrol", "Cylchrediad y gwaed", "Resbiradol"],
+    "Organau": ["Ysgyfaint", "Afu", "Arennau", "Croen"]
+  },
+    "Cynhyrchu Trydan": {
+    "Rhannau o'r grid cenedlaethol": ["Peilonnau", "Ceblau uwchben", "Newidydd Codi", "Newidydd Gostwng"],
+    "Egni Adnewyddadawy": ["Gwynt", "Solar", "Biomas", "Llanw"],
+    "Egni Anadnewyddadwy": ["Glo", "Olew", "Nwy", "Niwclear"],
+    "Rhannau o bwerdai": ["Boeler", "Generadur", "Tyrbin", "Twr Oeri"]
   }
 }
